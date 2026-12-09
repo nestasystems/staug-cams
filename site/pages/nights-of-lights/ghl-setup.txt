@@ -1,0 +1,54 @@
+NIGHTS OF LIGHTS PAGE: GOHIGHLEVEL SETUP
+=========================================
+
+PAGE PATH (URL slug)
+nights-of-lights
+(Full address: https://watchstaugustine.com/nights-of-lights)
+
+PAGE LANGUAGE
+English (en)
+
+---- Page Settings > SEO Meta Data ----
+
+Title:
+Nights of Lights 2026–27 St. Augustine | Parking & Live Cams
+
+Description:
+St. Augustine Nights of Lights runs nightly Nov. 21, 2026 – Jan. 18, 2027. Free to see. Light times, free shuttle days, parking, best spots and live cams.
+
+Author:
+Watch St. Augustine
+
+Keywords:
+Nights of Lights, St. Augustine Nights of Lights, Nights of Lights 2026, Nights of Lights 2027, St. Augustine Christmas lights, Nights of Lights parking, Nights of Lights shuttle, Light-Up Night, Regatta of Lights, Nights of Lights live cam, St. Augustine holiday lights, Plaza de la Constitucion lights, Bridge of Lions live cam, things to do St. Augustine December
+
+Social image:
+LEAVE THIS FIELD BLANK. The head code already has the social image tags.
+(Filling it in too would give the page two different share images.)
+
+IMAGE LINK, one-time step BEFORE pasting the head code:
+1. In GoHighLevel, go to Media and upload nights-of-lights-og.jpg.
+2. Copy its link. It will look like https://assets.cdn.filesafe.space/.../media/....jpg
+3. Open 1-head-tracking-code.txt in Notepad (Windows) or TextEdit (Mac).
+4. Use Find & Replace:
+   Find:         https://watchstaugustine.com/images/nights-of-lights-og.jpg
+   Replace with: (your copied link)
+   Click "Replace All". It should replace 9 times.
+
+
+---- Page Settings > Tracking Code > Head ----
+Paste everything in: 1-head-tracking-code.txt
+(AI crawler tags, social sharing tags, and the schema / FAQ structured data.
+GoHighLevel adds the canonical link on its own.)
+
+---- On the page ----
+One full-width section with no padding, containing ONE Custom Code element.
+Paste everything in: 2-custom-code-element.txt
+(Same setup as your other pages.)
+
+---- After you publish: 3 checks ----
+1. Open the live page, right-click > View Page Source, press Ctrl+F and search: rel="canonical"
+   It should appear ONCE. If it appears twice, tell Claude.
+2. Test at https://search.google.com/test/rich-results
+   You should see: Event, FAQ, Breadcrumbs.
+3. Google Search Console > URL Inspection > paste the page address > Request Indexing.
